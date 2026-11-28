@@ -1,0 +1,31 @@
+:root { --ink:#14213d; --paper:#f4f6fb; --card:#fff; --line:#dde2ee; --brand:#2f4bff; --ok:#12805c; --bad:#c2410c; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 "Source Sans 3", system-ui, sans-serif; }
+h1,h2,h3 { font-family:"Bricolage Grotesque", sans-serif; margin:0 0 .5rem; }
+header { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.5rem; background:var(--ink); color:#fff; }
+header h1 { font-size:1.25rem; margin:0; }
+main { max-width:1000px; margin:1.5rem auto; padding:0 1rem; display:grid; gap:1.25rem; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:1.25rem; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; }
+@media (max-width:760px){ .grid{grid-template-columns:1fr;} }
+label { display:block; font-weight:600; margin:.75rem 0 .25rem; }
+input,textarea { width:100%; padding:.6rem .7rem; border:1px solid var(--line); border-radius:6px; font:inherit; }
+textarea { min-height:140px; resize:vertical; }
+button { background:var(--brand); color:#fff; border:0; border-radius:6px; padding:.6rem 1.1rem; font:inherit; font-weight:600; cursor:pointer; }
+button.ghost { background:transparent; color:var(--brand); border:1px solid var(--brand); }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline:3px solid #9fb0ff; }
+button:disabled { opacity:.6; cursor:wait; }
+.err { color:var(--bad); font-weight:600; margin-top:.75rem; }
+.chips { display:flex; flex-wrap:wrap; gap:.4rem; }
+.chip { padding:.15rem .6rem; border-radius:999px; font-size:.9rem; border:1px solid; }
+.chip.ok { color:var(--ok); border-color:var(--ok); background:#e8f6f0; }
+.chip.bad { color:var(--bad); border-color:var(--bad); background:#fdeee6; }
+.chip.neutral { color:#475069; border-color:var(--line); background:#f0f2f8; }
+.bar { height:10px; background:var(--line); border-radius:6px; overflow:hidden; }
+.bar > span { display:block; height:100%; background:var(--brand); }
+.hist { display:flex; justify-content:space-between; gap:1rem; padding:.6rem 0; border-top:1px solid var(--line); align-items:center; }
+.hist:first-of-type { border-top:0; }
+.score { text-align:center; }
+.score svg { width:170px; height:170px; }
+ul.tips { margin:.25rem 0 0; padding-left:1.2rem; }
+a { color:var(--brand); }
